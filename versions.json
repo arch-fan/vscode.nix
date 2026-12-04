@@ -13,14 +13,14 @@
   },
   "insiders": {
     "version": "1.150.0-insider",
-    "rev": "aaed1d59c26b612ed7495a34b0e154da910b0bcc",
-    "serverHash": "sha256-jnCtthttHhgI0cG6e30J/u0YYEhg58MzOiZEpvsjklY=",
+    "rev": "06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2",
+    "serverHash": "sha256-C+QySv1LEexWXX3fuj/rhV7GXFEVLdK+ZEsFsj8hSkY=",
     "hashes": {
-      "x86_64-linux": "sha256-aGoY7J7N+eACGvv9eWK4OYVuHWv9XQ2AB1Hqa1kXdA8=",
-      "aarch64-linux": "sha256-R7hXVBTXva2ixcEnO/1Z5Xo7yfEY3PABky14/x+upF4=",
-      "armv7l-linux": "sha256-E1XZRwJArH71XS0PeTY1Lf0QjrferbN0SQa5mLEOl1c=",
-      "x86_64-darwin": "sha256-zBCvbWdmdvLqqiFkuygQedVKMjvSuTIfmD5K7ZfLDrc=",
-      "aarch64-darwin": "sha256-8oi3s66VBspg5Ot5D/GLgfu4qSmP+FIbwONCv8nwaok="
+      "x86_64-linux": "sha256-6J1Vi1NCcDY2KK0yoX6Va9uj4IuE+rDMPofr3CS+k58=",
+      "aarch64-linux": "sha256-oQ7LoCx2v+djJUhHhlUuNu2rkn88Kfk095MbIA/LdzI=",
+      "armv7l-linux": "sha256-tsqKjK99vVxoAqEMdceksAh+/uiUzWgiHJSImBAxOjw=",
+      "x86_64-darwin": "sha256-ZhwwCYuYWCqL4PybZQc+k1ijrGk2mQCAZUVMunzU4mw=",
+      "aarch64-darwin": "sha256-aStz3DGHovVNKOVRyrBFtdMEPEk4kiIpmdfjAEQ6brA="
     }
   }
 }
