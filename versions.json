@@ -1,26 +1,26 @@
 {
   "stable": {
-    "version": "1.149.1",
-    "rev": "b26542a094470aaf60ce086474e7ff20588b3d0f",
-    "serverHash": "sha256-Sb6NS1pizW5DrVGhaQDuz5C2MMAtt55GfIi0Tf86Ds0=",
+    "version": "1.150.0",
+    "rev": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+    "serverHash": "sha256-6XgNoOUxh7dUkIUCw8ugGNmyVswk64bfYQeZxlnWaVo=",
     "hashes": {
-      "x86_64-linux": "sha256-sRFaerqplXCV1d9eg1yr01hTymC38UKwZ7MyoMnCICg=",
-      "aarch64-linux": "sha256-2nMyKFcukDEDGlJqKlSKC8Ea0iZ9Qmj04nYhc6UgTDQ=",
-      "armv7l-linux": "sha256-JZ1+q9+iZyvbiYnZHBHacWD3RJ0qX2O2nMeBkyqpgn0=",
-      "x86_64-darwin": "sha256-0xC9ngqzclxUEE3O/R8jz1wXiYsFZ5BJ0DBjbOarDh0=",
-      "aarch64-darwin": "sha256-FR/9tsqDsgHqMxwdH7AIFhzjnUPsA1I5fzRHqEQ5BoQ="
+      "x86_64-linux": "sha256-7smy/vfyAuqWTCn0rSegkl9ZgOS5kyIHplVc2HVmEQU=",
+      "aarch64-linux": "sha256-Wro8LRO+NwDwtp4zRo1jub6OzNHiO1t9TcsxYjibGFg=",
+      "armv7l-linux": "sha256-JEiDAL4bAFehxjGnOZHg2q3yqHKud/Xk3R2hJPzP62U=",
+      "x86_64-darwin": "sha256-q55P/xucIRaXtBfANBl/kpweoFOVkZ2/BudrlzCiBmk=",
+      "aarch64-darwin": "sha256-MakN3v5oqV62Fkqm406fy/Vlyg/VAPkTX8hWKf8aijM="
     }
   },
   "insiders": {
     "version": "1.150.0-insider",
-    "rev": "455c7d918d75bf2f9671ebbe9ca413a47e120d04",
-    "serverHash": "sha256-AQRgCI4l3WtI0droImcp3abPBuvzgYQMeYF02t0WLl8=",
+    "rev": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+    "serverHash": "sha256-1fwztMofLrC+FJSLlDMkzWpic6mPlZkS2fD9om6+ylY=",
     "hashes": {
-      "x86_64-linux": "sha256-brLh5rLgUE0+QBBywMqNiu7QHsQPzMFhOs5tQlOSUCw=",
-      "aarch64-linux": "sha256-JG87gZiVVe7I3/A44X2FI/HJCA4aaoc0zpbKOmr7WCs=",
-      "armv7l-linux": "sha256-mhaWkaDEFQcIE0GgVt/1957zrb2yNUzydsey3VJAI7k=",
-      "x86_64-darwin": "sha256-1MN0uuivjtjmJfmT+W3giIqBgnDpDw7IR2e7RJDVR6A=",
-      "aarch64-darwin": "sha256-bewwmzDYjTYEpvAjlRQAzghUWJbZXnq7dLEldJmGqHg="
+      "x86_64-linux": "sha256-mj6JzbkIPK0SRK1wN0Nr9pvg6rjfNrM02MU1cWaJdRs=",
+      "aarch64-linux": "sha256-V04IjcQzGGdxGq2ITNqBJqdzkKgIdMJb9LPJvSU+Vxg=",
+      "armv7l-linux": "sha256-GSsPsB8FsbYE3B9bKtjrxyQExancgsP+cNLJ3V4XIKA=",
+      "x86_64-darwin": "sha256-H+kdChCbrYHhw+POfVoHGgUktpd+qrzw9r7/CJ9f/oc=",
+      "aarch64-darwin": "sha256-G1eWB+Rd2q8Of4fzO0BL+lzXFZzR/hdBumx/zcud/DY="
     }
   }
 }
